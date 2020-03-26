@@ -2,6 +2,8 @@ Welcome to the `dataprep` wiki!
 
 # Developer Documentation
 
+If you want to contribute a new feature, please first create an issue and discuss its feasibility! 
+
 * [Prerequisites for development](Prerequisites-for-development)
 * [Coding rules](Coding-rules)
 * [Steps to a successful PR](Steps-to-a-successful-PR)
