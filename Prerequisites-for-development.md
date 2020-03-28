@@ -1,8 +1,8 @@
 # Tools required for the development
 
-We use a bunch of tools to help us manage the codebase, development, and deployment. For you to have smooth coding experience, it is highly suggested to install these tools first right after you clone the dataprep source code.
+We use a bunch of tools to help us manage the codebase, development, and deployment. For you to have smooth coding experience, it is highly suggested to install these tools first right after cloning the dataprep source code.
 
-* The `git` command-line tool [link](https://git-scm.com/downloads).
+* The [`git`](https://git-scm.com/downloads) command-line tool for code management.
 * [Just](https://github.com/casey/just) for command running.
 * [Poetry](https://python-poetry.org/docs/#installation) for python dependency management.
 * Python 3.7 or higher.
