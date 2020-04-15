@@ -9,4 +9,4 @@ If you want to contribute a new feature, please first create an issue and discus
 * [Steps to a successful PR](Steps-to-a-successful-PR)
 * [Checklist for PR reviewer](Checklist-for-PR-reviewer)
 * [Steps to release a new version](Steps-to-release-a-new-version)
-
+* [Docstring best practice](Docstring-Best-Practice)
