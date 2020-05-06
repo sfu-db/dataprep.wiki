@@ -2,7 +2,7 @@ Welcome to the `dataprep` wiki!
 
 # Developer Documentation
 
-If you want to contribute a new feature, please first create an issue and discuss its feasibility! 
+If you want to contribute a new feature, please first [create an issue](https://github.com/sfu-db/dataprep/issues) and discuss its feasibility! 
 
 * [Prerequisites for development](Prerequisites-for-development)
 * [Coding rules](Coding-rules)
