@@ -16,4 +16,4 @@ If you want to contribute a new feature, please first [create an issue](https://
 * [What is the difference between `git merge` and `git rebase`](https://www.orbitale.io/2015/12/28/git-difference-between-merge-and-rebase.html)?
 * [Why `git rebase` is a better idea for you?](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
 * [learn basic git knowledge](https://courses.edx.org/courses/course-v1:HarvardX+CS50W+Web/course/)
-* [Understanding collaborating workflow] (https://www.atlassian.com/git/tutorials/comparing-workflows)
+* [Understanding collaborating workflow](https://www.atlassian.com/git/tutorials/comparing-workflows)
