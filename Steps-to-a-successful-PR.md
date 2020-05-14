@@ -8,3 +8,5 @@ When submitting a PR, please follow these steps:
 6. You ensure RSR, and again you request the code review.
 7. The reviewer approves your PR and he clicks the `merge` button.
 8. Congratulations! You successfully contribute to Dataprep and we really appreciate that!
+
+9. [**Internal Only**] For internal contributors (those who create branches into dataprep repo), please keep your branch name following the git workflow convention. E.g. a feature branch should named as `feat/<feature_name?` and a fix branch should be `fix/<fix_name>`.
