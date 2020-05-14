@@ -1,4 +1,4 @@
-As a PR reviewer, you are required to ensure **ALL** the following items are checked.
+As a PR reviewer, you are required to ensure **ALL** the following items are checked. You are also required to [response fast](https://github.com/google/eng-practices/blob/master/review/reviewer/speed.md).
 
 # Before starting a review
 
