@@ -1,6 +1,6 @@
 When submitting a PR, please follow these steps:
 
-1. You finish the code and ensure it has a good quality.
+1. The code meets "small CL" [requirement](https://github.com/google/eng-practices/blob/master/review/developer/small-cls.md) and has a good quality.
 2. **R**(ebase)-**S**(quash)-**R**(eword): You rebase the commits onto the newest develop branch, squash the unnecessary commits and merge commits and reword the commit messages. You make sure the commit messages conform to the [coding rules](Coding-rules) and are informative as release notes (we generate release notes directly from commit messages). **Attention: Do not have fix commits that fix bugs from the same PR!**
 3. You create a PR and fill in the PR template carefully. If any UI changes are involved, a screenshot should also be included. If an issue is closed by this PR, add `closes #<issue-id>` in your PR text.
 4. You wait until CI passes. If CI failed, change the code until CI passes and ensure RSR.
