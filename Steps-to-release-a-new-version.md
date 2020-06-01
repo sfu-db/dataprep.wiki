@@ -3,6 +3,7 @@
 * Be a core team member (currently all the core members are from SFU-DB lab).
 * A Github account that has the permission to do a release on this repo.
 * The username and password to [PyPI](https://pypi.org/) for wheel uploading.
+* [Semantic release](https://github.com/relekang/python-semantic-release).
 * The [Github command-line tool](https://github.com/github/hub).
 * [Development tools](Prerequisites-for-development)
 # 
