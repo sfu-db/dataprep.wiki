@@ -13,6 +13,7 @@ If you want to contribute a new feature, please first [create an issue](https://
 
 # Efficient Git
 
+* [A long but very good git lecture](https://youtu.be/2sjqTHE0zok).
 * [What is the difference between `git merge` and `git rebase`](https://www.orbitale.io/2015/12/28/git-difference-between-merge-and-rebase.html)?
 * [Why `git rebase` is a better idea for you?](https://www.atlassian.com/git/tutorials/merging-vs-rebasing#the-golden-rule-of-rebasing)
 * [learn basic git knowledge](https://courses.edx.org/courses/course-v1:HarvardX+CS50W+Web/course/)
