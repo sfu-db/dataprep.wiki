@@ -1,5 +1,6 @@
 When submitting a PR, please follow these steps:
 
+0. We highly suggest you submit your change as a [draft](https://github.blog/2019-02-14-introducing-draft-pull-requests) if you haven't finished your code.
 1. The code meets "small CL" [requirement](https://github.com/google/eng-practices/blob/master/review/developer/small-cls.md) and has a good quality.
 2. **R**(ebase)-**S**(quash)-**R**(eword): You rebase the commits onto the newest develop branch, squash the unnecessary commits and merge commits and reword the commit messages. You make sure the commit messages conform to the [coding rules](Coding-rules) and are informative as release notes (we generate release notes directly from commit messages). Detailed steps:
    1. Assume you named the `dataprep` repo as "origin" in your local git workspace.
