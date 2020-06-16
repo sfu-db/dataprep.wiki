@@ -2,18 +2,19 @@
 
 * Create the Epic issue when doing semester planning (already done for summer)
   - [ ] Create the issue
-  - [ ] Write down the title and description
+  - [ ] Write down the title and description. This usually contains motivations and possible design, but the implementation details are left to the Task issue.
   - [ ] Attach labels: EDA or DC? Enhancement or Bug?
   - [ ] Add yourself as the assignee
   - [ ] Convert this issue to Epic
   - [ ] Add the issue to Roadmap and give it a time estimation
   Notes: no need to assign points to Epic issues.
 
-* Create Task issues belong to an Epic
+* Break down an Epic issue to several Task issues
 
-  - [ ] Create the issue
-  - [ ] Write down the title and description
-  - [ ] If there are multiple steps, make steps into a checklist.
+  - [ ] Create the issue(s)
+  - [ ] Write down the title and description, containing implementation details.
+  - [ ] If there are multiple Task issues, set the dependencies.
+  - [ ] If there are multiple steps in a single Task issue, make steps into a checklist.
   - [ ] Attach labels: EDA or DC? Enhancement or Bug?
   - [ ] Add the one will do the task as the assignee, or yourself if you are not clear.
   - [ ] Add this issue to the Epic, or no nothing if it is a no Epic issue
