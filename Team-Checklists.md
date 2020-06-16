@@ -7,6 +7,7 @@
   - [ ] Add yourself as the assignee
   - [ ] Convert this issue to Epic
   - [ ] Add the issue to Roadmap and give it a time estimation
+
   Notes: no need to assign points to Epic issues.
 
 * Break down an Epic issue to several Task issues
