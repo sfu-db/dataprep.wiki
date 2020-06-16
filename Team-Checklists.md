@@ -1,4 +1,4 @@
-Non-team members will only contribute through PR
+Non-team members will only contribute through PR and the team will take care of these PRs in the triage process.
 
 # For mentors
 
