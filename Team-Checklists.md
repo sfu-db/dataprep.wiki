@@ -2,7 +2,7 @@
 
 * Create the Epic issue when doing semester planning (already done for summer)
   - [ ] Create the issue
-  - [ ] Write down the title and description. This usually contains motivations and possible design, but the implementation details are left to the Task issue.
+  - [ ] Write down the title and description. This usually contains motivations and possible design, but the implementation details are left to the Task issues.
   - [ ] Attach labels: EDA or DC? Enhancement or Bug?
   - [ ] Add yourself as the assignee
   - [ ] Convert this issue to Epic
