@@ -23,7 +23,7 @@
 
 * Sprint planning
 
-  - [ ] Re-estimate [time, priority] unfinished tasks from the previous Sprint.
+  - [ ] Re-estimate [time, priority] of unfinished tasks from the previous Sprint.
   - [ ] Create Sprint in the Milestone (version number)
   - [ ] Move tasks from Develop Backlog to Sprint Backlog. No Epic should be moved to the Sprint Backlog unless it is also a task. Sort the tasks by their priorities.
   - [ ] Assign Milestone for the tasks in the Sprint Backlog. 
