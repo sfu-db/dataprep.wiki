@@ -1,5 +1,3 @@
-Non-team members will only contribute through PR and the team will take care of these PRs in the triage process.
-
 # For mentors
 
 * Create the Epic issue when doing semester planning (already done for summer)
@@ -48,9 +46,8 @@ Non-team members will only contribute through PR and the team will take care of 
 
 * Create PR for an issue
   * [ ] Create the PR (draft if partially finished) as earlier as possible
-  * [ ] Connect PR to the issue (ZenHub). Non-team PR will be handle in the triage process.
-  * [ ] If the PR closes an issue, add "Closes #issue-id" to the description.
-  * [ ] Drag the Issue/PR to the In Progress board. Non-team PR will skip this step.
+  * [ ] If the PR closes an issue, add "Closes #issue-id" to the description or use the Github Linked Issue feature. Otherwise, mention the issue using "This is a part of #issue-id".
+  * [ ] Drag the corresponding Issue to the In Progress board. Non-team PR will skip this step.
 
 * Asking for code review
   - [ ] Resolve any review comments from the previous review
