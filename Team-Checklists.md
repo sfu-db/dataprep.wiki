@@ -40,8 +40,8 @@ Non-team members will only contribute through PR
 * Code review
 
   - [ ] Check if previous review comments are resolved
-  - [ ] Review the code and leave comments, or approve.
-  - [ ] Merge the commit if all checks passed.
+  - [ ] Review the code, leave comments and request change, or approve.
+  - [ ] If approved, merge the commit if all checks passed.
   - [ ] Close the issue if all the tasks in the issue are finished.
 
 # For whom is contributing the code
