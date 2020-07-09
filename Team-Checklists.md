@@ -56,6 +56,7 @@
 
 # Release a new version
 
+- [ ] Start this checklist 3 days before our release date.
 - [ ] Install the dependencies as mentioned in https://github.com/sfu-db/dataprep/wiki/Steps-to-release-a-new-version.
 - [ ] Check which PR(s) are included in the release by `semantic-release changelog`.
 - [ ] Check if the tests and the documentation are updated for each PR from the changelog. Please read through the PR carefully.
