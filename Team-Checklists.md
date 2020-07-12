@@ -36,12 +36,12 @@
   - [ ] Decide if the issue should be in {Epic, icebox, dev backlog}.
   - [ ] If super urgent, put the task into Sprint Backlog and ask someone to fix.
 
-# Code review
+# Code review and merge
 
   - [ ] Check if previous review comments are resolved.
   - [ ] Check if new tests and documentation are added.
-  - [ ] Review the code, leave comments and request change, or approve.
-  - [ ] If approved, merge the commit if all checks passed.
+  - [ ] Review the code, leave comments and request change, and approve the previous request of change.
+  - [ ] If approved, the code reviewer merges the PR after all checks passed.
   - [ ] Close the issue if all the tasks in the issue are finished.
 
 # Create PR for an issue
