@@ -75,4 +75,5 @@ The following is the list of currently supported scopes:
 * **eda.plot**
 * **eda.plot_correlation**
 * **eda.plot_missing**
-* **data_connector**
+* **connector**
+* **cleaning**
