@@ -72,8 +72,9 @@ The scope should be the name of the component affected (as perceived by the pers
 
 The following is the list of currently supported scopes:
 
-* **eda.plot**
-* **eda.plot_correlation**
-* **eda.plot_missing**
+* **eda.distribution**
+* **eda.correlation**
+* **eda.missing**
+* **eda.data_array**
 * **connector**
 * **cleaning**
