@@ -77,4 +77,4 @@ The following is the list of currently supported scopes:
 * **eda.missing**
 * **eda.data_array**
 * **connector**
-* **cleaning**
+* **clean**
