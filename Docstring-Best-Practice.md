@@ -74,3 +74,81 @@ Dataprep uses a few sphinx packages to accelerate docstring writing, thus brings
 * Make class members private by a leading `_`. 
 
   Remember all the members without a leading underscore will be shown in the documentation!
+
+## DataPrep.Clean Docstring Recommendations:
+
+1. **Module Docstring:** one short description of the main purpose of the file. E.g.,
+
+```
+"""Clean and validate a DataFrame column containing geographic coordinates."""
+```
+
+2. **Function Docstring**
+  
+    a.  Start with a high-level, one-sentence description of the function. E.g,
+
+    ```
+    """
+    Clean and standardize latitude and longitude coordinates.
+    ```
+
+    b. Optionally, further relevant information can be given in paragraphs under the first sentence.
+
+    c. If there exists an associated User Guide, the last sentence before the parameter descriptions should reference it. E.g.,
+
+    ```
+    Read more in the :ref:`User Guide <clean_lat_long_user_guide>`.
+
+    Parameters
+    ----------
+    ```
+
+3. **Parameter Descriptions**
+
+    a. If a parameter defines a format, an example should be given. E.g.
+
+    ```
+    output_format
+        The desired format of the coordinates.
+            - 'dd': decimal degrees (51.4934, 0.0098)
+            - 'ddh': decimal degrees with hemisphere ('51.4934° N, 0.0098° E')
+            - 'dm': degrees minutes ('51° 29.604′ N, 0° 0.588′ E')
+            - 'dms': degrees minutes seconds ('51° 29′ 36.24″ N, 0° 0′ 35.28″ E')
+
+        (default: 'dd')
+    ```
+
+    b. The default value should be specified after a blank line at the end of the parameter description for example as below
+
+    ```
+    report
+        If True, output the summary report. Otherwise, no report is outputted.
+
+        (default: True)
+    ```
+
+    c. If a parameter has the exact same functionality as in other functions, the description should be the same. E.g., the `report` parameter above.
+
+4. **Examples:** after defining the parameters, include a short example that demonstrates the function. E.g.
+
+```
+    Examples
+    --------
+    Split a column containing latitude and longitude strings into separate
+    columns in decimal degrees format.
+
+    >>> df = pd.DataFrame({'coordinates': ['51° 29′ 36.24″ N, 0° 0′ 35.28″ E', '51.4934° N, 0.0098° E']})
+    >>> clean_lat_long(df, 'coordinates', split=True)
+                            coordinates  latitude  longitude
+    0  51° 29′ 36.24″ N, 0° 0′ 35.28″ E   51.4934     0.0098
+    1             51.4934° N, 0.0098° E   51.4934     0.0098
+```
+
+**Notes:**
+1. Each statement should begin with a capital letter and end with a period.
+2. All internal functions should begin with an underscore so they do not appear in the documentation.
+3. Be declarative and concise.
+
+
+
+
