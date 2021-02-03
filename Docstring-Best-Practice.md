@@ -149,6 +149,12 @@ Dataprep uses a few sphinx packages to accelerate docstring writing, thus brings
 2. All internal functions should begin with an underscore so they do not appear in the documentation.
 3. Be declarative and concise.
 
+### Auto-generating the API Reference
 
+To add a file to appear in the API reference section of the documentation, add it in alphabetical order [here](https://github.com/sfu-db/dataprep/blob/develop/docs/source/api_reference/dataprep.clean.rst).
+
+### Reference a User Guide from a Docstring
+
+To create a reference between a User Guide and docstring, follow the instructions [here](https://docs.google.com/document/d/1aE4Tqf8yjnH0Isqz6l1rEcXSqP-UF0lihTjLwzpESfk/edit?usp=sharing).
 
 
