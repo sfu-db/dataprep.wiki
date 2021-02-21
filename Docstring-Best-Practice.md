@@ -118,7 +118,7 @@ Dataprep uses a few sphinx packages to accelerate docstring writing, thus brings
         (default: 'dd')
     ```
 
-    b. The default value should be specified after a blank line at the end of the parameter description for example as below
+    b. The default value should be specified after a blank line at the end of the parameter description. E.g.,
 
     ```
     report
@@ -147,7 +147,7 @@ Dataprep uses a few sphinx packages to accelerate docstring writing, thus brings
 **Notes:**
 1. Each statement should begin with a capital letter and end with a period.
 2. All internal functions should begin with an underscore so they do not appear in the documentation.
-3. Be declarative and concise.
+3. Please use single quotes for text (i.e., 'US' not "US") in the docstring.
 
 ### Auto-generating the API Reference
 
@@ -155,6 +155,12 @@ To add a file to appear in the API reference section of the documentation, add i
 
 ### Reference a User Guide from a Docstring
 
-To create a reference between a User Guide and docstring, follow the instructions [here](https://docs.google.com/document/d/1aE4Tqf8yjnH0Isqz6l1rEcXSqP-UF0lihTjLwzpESfk/edit?usp=sharing).
+To create a link to a user guide from a docstring, follow the instructions [here](https://docs.google.com/document/d/1aE4Tqf8yjnH0Isqz6l1rEcXSqP-UF0lihTjLwzpESfk/edit?usp=sharing).
 
+### Reference a DataPrep Function from a User Guide
 
+To link to a function from a user guide, first set the raw NBConvert format of the cell to reST as explained in the previous section. Then use the syntax :func:\`Text you want to link \<full path to function\>\`. For example :func:\`clean_country() \<dataprep.clean.clean_country.clean_country\>\`.
+
+### Generate the Documentation Locally
+
+To preview the documentation, run `poetry run sphinx-build -M html docs/source docs/build` in your dataprep directory. A local copy of the main page can then be accessed from docs/build/html/index.html.
