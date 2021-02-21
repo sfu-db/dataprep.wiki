@@ -159,7 +159,7 @@ To create a link to a user guide from a docstring, follow the instructions [here
 
 ### Reference a DataPrep Function from a User Guide
 
-To link to a function from a user guide, first set the raw NBConvert format of the cell to reST as explained in the previous section. Then use the syntax :func:\`Text you want to link \<full path to function\>\`. For example :func:\`clean_country() \<dataprep.clean.clean_country.clean_country\>\`.
+To link to the API reference of a function from a user guide, first set the raw NBConvert format of the cell to reST as explained in the previous section. Then use the syntax :func:\`Text you want to link \<full path to function\>\` to reference the function's API docstring. For example :func:\`clean_country() \<dataprep.clean.clean_country.clean_country\>\`. Please link to a function when it's first introduced in the user guide.
 
 ### Generate the Documentation Locally
 
