@@ -8,4 +8,4 @@ We use a bunch of tools to help us manage the codebase, development, and deploym
 * Python 3.7 or higher.
 
 # Installing python dependencies
-After you first clone the source code, please make sure to run `poetry install` in the **project root** at least once. This will create the virtualenv and download all the dependencies for you. Later, by prepending `poetry`, every command you execute will be in the virtualenv. E.g. `poetry python xyz.py` instead of `python xyz.py` will use `python` to run the file `xyz.py` in the virtualenv.
+After you first clone the source code, please make sure to run `poetry install` in the **project root** at least once. This will create the virtualenv and download all the dependencies for you. Later, by prepending `poetry`, every command you execute will be in the virtualenv. E.g. `poetry run python xyz.py` instead of `python xyz.py` will use `python` to run the file `xyz.py` in the virtualenv.
