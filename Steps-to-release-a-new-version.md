@@ -8,7 +8,7 @@
 * [Development tools](Prerequisites-for-development)
 
 # Steps
-
+- [ ] Install [gh](https://github.com/cli/cli)
 - [ ] Keep your local workspace clean, ensure everything is already committed / pulled. Note: the release starts from the local develop branch.
 - [ ] Decide the release type: it should be any of `major`, `minor` or `patch`. Take a look at the standard for [rules](https://semver.org/).
 - [ ] Run command `just release-note` to check the release note.
