@@ -7,3 +7,5 @@
 - [ ] Wait for Conda bot submit a PR to https://github.com/conda-forge/dataprep-feedstock/pulls.
 - [ ] Check if the PR is correct
 - [ ] Merge the PR to release a Conda version.
+- [ ] Write a TL;DR; for the release note into the README
+- [ ] Update the website
